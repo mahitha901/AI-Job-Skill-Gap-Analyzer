@@ -1,0 +1,39 @@
+
+{
+    "programming_languages": [
+        "python",
+        "java",
+        "c",
+        "c++",
+        "sql",
+        "javascript"
+    ],
+    "machine_learning": [
+        "machine learning",
+        "deep learning",
+        "scikit-learn",
+        "tensorflow",
+        "pytorch",
+        "xgboost"
+    ],
+    "data_science": [
+        "numpy",
+        "pandas",
+        "matplotlib",
+        "seaborn",
+        "data analysis"
+    ],
+    "tools": [
+        "jupyter notebook",
+        "google colab",
+        "vs code",
+        "git",
+        "github"
+    ],
+    "nlp": [
+        "nlp",
+        "natural language processing",
+        "spacy",
+        "nltk"
+    ]
+}
